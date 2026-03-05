@@ -1110,7 +1110,7 @@ void WiThrottleProtocol::processStealNeeded(char multiThrottle, char *c, int len
 void WiThrottleProtocol::processTurnoutAction(char *c, int len) {
     if (delegate) {
         String s(c);
-        String systemName = s.substring(1,s.length()-1);
+        String systemName = s.substring(1);
         TurnoutState state = TurnoutUnknown;
         if (c[0]=='2') {
             state = TurnoutClosed;
